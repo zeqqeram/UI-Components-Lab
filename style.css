@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-primario: #ccc;
+    --color-secundario: #0000ff;
+    --color-acento: #00ff00;
+    --color-fuente-primaria: #000;
+    --color-fuente-secundaria: #fff;
+}
+
+body {
+    background-color: var(--color-primario);
+    color: var(--color-fuente-primaria);
+}
+
+header {
+    background-color: var(--color-secundario);
+    padding: 16px;
+}
+
+.options_list {
+    display: flex;
+    gap: 8px;
+    list-style: none;
+    justify-content: flex-end;
+}
+
+.nav_option {
+    color: var(--color-fuente-secundaria);
+    text-decoration: none;
+    padding: 16px;
+}
+
+.nav_option:hover {
+    background-color: var(--color-acento);
+    color: var(--color-fuente-primaria);
+}
+
+.hero {
+    height: 100vh;
+    background-image: url(./assets/img/img_card.jpg);
+    position: relative;
+    padding: 0 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: #0000009d;
+}
+
+.hero_content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    color: var(--color-fuente-secundaria);
+}
+
+.btn {
+    padding: 16px;
+    background-color: var(--color-secundario);
+    color: var(--color-fuente-secundaria);
+    border: 1px solid transparent;
+}
+
+.btn:hover {
+    background-color: var(--color-acento);
+    color: var(--color-fuente-primaria);
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.card {
+    height: 200px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    background-color: var(--color-secundario);
+    color: var(--color-fuente-secundaria);
+}
+
+.card:hover {
+    background-color: var(--color-acento);
+    color: var(--color-fuente-primaria);
+}
+
+.card>img {
+    width: fit-content;
+    height: 50%;
+}
+
+.card_text {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
